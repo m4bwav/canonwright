@@ -6,6 +6,8 @@ An agent plugin for adapting a published book with AI image and video models. It
 
 ## Install
 
+New to this? Start with [Getting started](https://github.com/m4bwav/canonwright/wiki/Getting-Started): it walks through installing Python and the plugin, step by step per OS.
+
 ```
 claude plugin marketplace add m4bwav/canonwright
 claude plugin install canonwright@canonwright
@@ -22,7 +24,7 @@ python skills/canonwright/scripts/cw.py check bibles/the-time-machine prompt.txt
 python skills/canonwright/scripts/cw.py export bibles/the-time-machine --to artwright --out brief.json
 ```
 
-Python 3.8+, standard library only. Worked example: [Frankenstein (1818)](skills/canonwright/examples/frankenstein-1818/bible.md), where the book's creature (yellow skin, flowing black hair, black lips) is not the film's.
+[Python 3.8+](https://github.com/m4bwav/canonwright/wiki/Install-Python), standard library only. Worked example: [Frankenstein (1818)](skills/canonwright/examples/frankenstein-1818/bible.md), where the book's creature (yellow skin, flowing black hair, black lips) is not the film's.
 
 ## Private bibles
 
