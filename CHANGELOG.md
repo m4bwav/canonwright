@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.1] - 2026-12-22
+
+- `cw.py --help` says what each of its seven commands does; before, it only named them. A test fails when a command has no line in the help.
+- The README links its requirements to the wiki's setup pages, and the plugin is described as one for any agent.
+
 ## [0.3.0] - 2026-11-19
 
 - Optional `motif` kind with `states` (`{state, ref}` per appearance) and an optional `role` (`{text, ref}`) on places; lint requires the ref (`state-incomplete`, `role-incomplete`). Existing bibles lint unchanged (PR #6).
