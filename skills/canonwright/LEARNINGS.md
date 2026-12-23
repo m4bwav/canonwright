@@ -1,5 +1,7 @@
 # Learnings: canonwright
 
+Related: [RESEARCH.md](RESEARCH.md), [CHANGELOG.md](CHANGELOG.md), [TESTS.md](TESTS.md).
+
 Lessons that shaped [SKILL.md](SKILL.md) and cw.py. Seeded 2026-11-15 from a harvest of one owner's notes on several AI-video adaptations of novels (62 lessons; only the general ones are here, owner-specific ones live in the private sidecar). Harvest numbers in brackets. Entry shape: `L-NNN code-name · date · source · lesson · fix`.
 
 - L-001 `read-the-book-cite-lines` · 2026-11-15 · film notes [1, 48] · Guidance from memory or film images drifts from the book. · Read the book through readwright; every canon line quotes and cites.
