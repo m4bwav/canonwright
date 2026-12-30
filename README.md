@@ -13,6 +13,8 @@ claude plugin marketplace add m4bwav/canonwright
 claude plugin install canonwright@canonwright
 ```
 
+Google Antigravity: `agy plugin install https://github.com/m4bwav/canonwright`.
+
 ## Quick start
 
 Ask "make a canon bible for the Morlocks from The Time Machine" or "canon check this prompt against the bible". The skill reads the book a section at a time (with readwright, if installed) and uses `cw.py`:

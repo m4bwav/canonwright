@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "canonwright",
+  "description": "Canon bibles for adapting a published book with AI image and video models: quoted descriptions with chapter refs, rulings where the book is silent, model misses and fixes, yes/no canon checks. cw.py new, lint, stamp, verify, check, export.",
+  "author": {
+    "name": "m4bwav"
+  },
+  "repository": "https://github.com/m4bwav/canonwright",
+  "license": "MIT"
+}
